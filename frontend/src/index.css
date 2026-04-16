@@ -1,0 +1,46 @@
+:root {
+  --bg: #0c0e12;
+  --surface: #141820;
+  --border: #252b36;
+  --text: #e8eaed;
+  --muted: #8b939e;
+  --accent: #3b82f6;
+  --accent-dim: #2563eb33;
+  --success: #22c55e;
+  --warn: #eab308;
+  --error: #ef4444;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+textarea,
+input,
+select {
+  font-family: inherit;
+}
+
+code,
+pre {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
